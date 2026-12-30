@@ -1,0 +1,22 @@
+# Build output
+dist/
+build/
+*.manifest
+
+# Generated icon (run make_icon.py to recreate)
+assets/jxr2jpg.ico
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+archive/
